@@ -1,5 +1,9 @@
 # Google Tips and Tricks for teaching effectivly
 
+## Table of Contents
+1. [Part 1](#Part-1)
+2. [Part 2](#Part-2)
+
 ## Part 1 
 
 This is where the magic happens.
@@ -14,3 +18,12 @@ go|stop|stay
 ## Part 2
 
 And more magic happens here, too!
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=t_iTyM9uaqk&t=60s">
+         <img src="https://www.youtube.com/watch?v=t_iTyM9uaqk&t=60s" style="width:100%;">
+      </a>
+</div> 
+
+[visit us](http://www.loqgames.com)
+mailto: shae.spreafico@gmail.com
