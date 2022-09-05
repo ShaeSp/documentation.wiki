@@ -4,6 +4,7 @@
 
 This is where the magic happens.
 
+![book](https://github.com/ShaeSp/documentation/blob/main/KS%20Download%20Rulebook_Mesa%20de%20trabajo%201.png)
 
 |Think|Plan|Teach
 ---|---|---|
