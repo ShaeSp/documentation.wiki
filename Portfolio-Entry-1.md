@@ -42,7 +42,7 @@ In this step you’ll prepare your template so that it’s ready to receive the 
 
 
 
- **1.3** One by one, select the variable elements and click on the Make Text Dynamic icon. Dynamic objects change according to the entries in the spreadsheet that you connect them with. When you make an object dynamic, you’ll see that it’s automatically listed as a numbered variable.
+ **1.3** One by one, select the variable elements and click on the **Make Text Dynamic** icon. Dynamic objects change according to the entries in the spreadsheet that you connect them with. When you make an object dynamic, you’ll see that it’s automatically listed as a numbered variable.
 
 
 
@@ -56,56 +56,56 @@ In this step you’ll prepare your spreadsheet so that the data is ready to impo
 _A correctly prepared spreadsheet ready to be imported into Illustrator._
 
 
-Across the top row of the spreadsheet, insert the variable names. These must correspond with the variables you just created in your template file. Each variable has its own corresponding column.
+**2.1 **Across the top row of the spreadsheet, insert the variable names. These must correspond with the variables you just created in your template file. Each variable has its own corresponding column.
  
 
 
 
-Insert an “@” sign before any image variables in your template. 
-If the variable in question is an image, it needs to be prefaced by an “@” sign: this tells Illustrator that it should search for this variable in a location you specify.
+**2.2** Insert an “@” sign before any image variables in your template. 
+If the variable in question is an image, it needs to be prefaced by an “**@**” sign: this tells Illustrator that it should search for this variable in a location you specify.
 
 
 
 
-## 3. Insert your data. 
-Having already gathered your data, insert it in the appropriate variable columns. Note that each row represents the data for one full variant of your template. For any image variables, you must specify the location of the image on your computer or network. See the video below, or read Image variables: handling guide for more information.
+**2.3** Insert your data. 
+Having already gathered your data, insert it in the appropriate variable columns. Note that each row represents the data for one full variant of your template. For any image variables, you must specify the location of the image on your computer or network. See the video below, or read _**Image variables: handling guide**_ for more information.
 
 
 
 
 
-Each row represents the data of one full variant of your template.
+_Each row represents the data of one full variant of your template._
 
-Save your spreadsheet as a CSV file.
+**2.4** Save your spreadsheet as a CSV file.
 
 
 
-Import your data 
+## 3. Import your data 
 
 Finally, you’ll import your data to create the variants.
 
-Click on the List icon in the top right corner of the Variables panel. In the drop-down menu, select Load Variable Library.
+**3.1** Click on the **List **icon in the top right corner of the Variables panel. In the drop-down menu, select **Load Variable Library**.
 
 
 
-Find and load the CSV file you created earlier. 
+**3.2** Find and load the CSV file you created earlier. 
 
-Your variants should all now have been loaded to your file! Preview them by clicking on the Data Set arrows. 
+**3.3** Your variants should all now have been loaded to your file! Preview them by clicking on the **Data Set** arrows. 
 
 
-You can export your files individually or in bulk (for this see Batch export all of your files using the Actions panel)
+**3.4** You can export your files individually or in bulk (for this see _**Batch export all of your files using the Actions panel**_)
 
 
 
 ## Summary
 
-If you want to make multiple variants of your artwork or text, data merge is your best solution. It will save you time and is more accurate than manual data transfer. There are three steps: you’ll need to 1) prepare your template to receive the new data, 2) prepare your data in a spreadsheet, 3) import the data to Illustrator. 
+If you want to make multiple variants of your artwork or text, **data merge** is your best solution. It will save you time and is more accurate than manual data transfer. There are three steps: you’ll need to 1) prepare your template to receive the new data, 2) prepare your data in a spreadsheet, 3) import the data to Illustrator. 
 
 
 
 ## Related articles
 
-Batch export all of your files using the Actions panel  
-What should you use for Data Merge: Illustrator or InDesign?  
+_**Batch export all of your files using the Actions panel  **_  
+_**What should you use for Data Merge: Illustrator or InDesign?  **_
 
 mailto: shae.spreafico@gmail.com
