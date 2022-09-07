@@ -37,7 +37,7 @@ _Possible use case_: With data merge, you could quickly change all the names and
 
 In this step you’ll prepare your template so that it’s ready to receive the new data that will be used to create the variants.
 
-1.1 Open the Variables panel from the menu bar: select **Window > Variables**.  <br/>
+1.1 Open the Variables panel from the menu bar: select `Window > Variables`  <br/>
 
 1.2 To create variants of your template artwork, you first need to select which of its elements will vary. In the artwork below, three elements will vary:  
 *  **A)** the name text  
@@ -50,7 +50,7 @@ In this step you’ll prepare your template so that it’s ready to receive the 
 
 
 
- **1.3** One by one, select the variable elements and click on the **Make Text Dynamic** icon. Dynamic objects change according to the entries in the spreadsheet that you connect them with. When you make an object dynamic, you’ll see that it’s automatically listed as a numbered variable.
+ **1.3** One by one, select the variable elements and click on the `Make Text Dynamic` icon. Dynamic objects change according to the entries in the spreadsheet that you connect them with. When you make an object dynamic, you’ll see that it’s automatically listed as a numbered variable.
 
 
 <img src="https://user-images.githubusercontent.com/112889778/188756370-c6e5d6e8-79fa-4694-926d-059bcfdd5f80.gif" width="40%"/>
@@ -100,7 +100,7 @@ _Each row represents the data of one full variant of your template._
 
 Finally, you’ll import your data to create the variants.
 
-**3.1** Click on the **List** icon in the top right corner of the Variables panel. In the drop-down menu, select **Load Variable Library**.
+**3.1** Click on the `List` icon in the top right corner of the Variables panel. In the drop-down menu, select `Load Variable Library`.
 
 <img src="https://user-images.githubusercontent.com/112889778/188757086-779c38ea-71db-4014-a6cd-31b5e2748906.png" width="40%"/>  <br/>
 
@@ -109,7 +109,7 @@ Finally, you’ll import your data to create the variants.
 
 **3.2** Find and load the CSV file you created earlier. 
 
-**3.3** Your variants should all now have been loaded to your file! Preview them by clicking on the **Data Set** arrows. 
+**3.3** Your variants should all now have been loaded to your file! Preview them by clicking on the `Data Set` arrows. 
 
 <img src="https://user-images.githubusercontent.com/112889778/188757129-c592a934-5f1e-48b1-b22d-1795f07df539.gif" width="40%"/> <br/>
 
