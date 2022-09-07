@@ -2,7 +2,7 @@
 
 Learn the fastest and most accurate way to make multiple variants of your artwork and text.
 
-<img src="https://user-images.githubusercontent.com/112889778/188751403-746b2b65-1fa1-43ca-b914-3232950eff4e.png" width="50%"/>
+<img src="https://user-images.githubusercontent.com/112889778/188859143-9f064386-af9e-42b5-b2f2-578a15cd7318.png" width="50%"/>
 <img src="https://user-images.githubusercontent.com/112889778/188751428-74ff023d-27c7-4154-a376-3531b4034abc.gif" width="20%"/>
 
 ## Table of Contents
@@ -37,13 +37,16 @@ _Possible use case_: With data merge, you could quickly change all the names and
 
 In this step you’ll prepare your template so that it’s ready to receive the new data that will be used to create the variants.
 
-1.1 Open the Variables panel from the menu bar: select **Window > Variables**.  
-1.2 To create variants of your template artwork, you first need to select which of its elements will vary. In the artwork below, three elements will vary:  
- **A)** the name text  
- **B)** the job text  
- **C)** the image  
+1.1 Open the Variables panel from the menu bar: select **Window > Variables**.  <br/>
 
-<img src="https://user-images.githubusercontent.com/112889778/188756120-2e313bf7-502d-46d0-acee-5c8700af7f88.png" width="40%"/>
+1.2 To create variants of your template artwork, you first need to select which of its elements will vary. In the artwork below, three elements will vary:  
+*  **A)** the name text  
+*  **B)** the job text  
+*  **C)** the image  
+
+<img src="https://user-images.githubusercontent.com/112889778/188756120-2e313bf7-502d-46d0-acee-5c8700af7f88.png" width="40%"/>  <br/>
+
+<br/>
 
 
 
@@ -65,14 +68,16 @@ _A correctly prepared spreadsheet ready to be imported into Illustrator._
 
 **2.1** Across the top row of the spreadsheet, insert the variable names. These must correspond with the variables you just created in your template file. Each variable has its own corresponding column.
  
-<img src="https://user-images.githubusercontent.com/112889778/188756723-ae831bc3-f685-4397-90f9-e4932e222c81.png" width="20%"/>
+<img src="https://user-images.githubusercontent.com/112889778/188756723-ae831bc3-f685-4397-90f9-e4932e222c81.png" width="20%"/>  <br/>
+
 
 
 
 **2.2** Insert an “@” sign before any image variables in your template. 
 If the variable in question is an image, it needs to be prefaced by an “**@**” sign: this tells Illustrator that it should search for this variable in a location you specify.
 
-<img src="https://user-images.githubusercontent.com/112889778/188756951-c900d177-4ba1-437d-9a1a-0169226781be.png" width="20%"/>
+<img src="https://user-images.githubusercontent.com/112889778/188756951-c900d177-4ba1-437d-9a1a-0169226781be.png" width="20%"/>  <br/>
+
 
 
 
@@ -95,9 +100,10 @@ _Each row represents the data of one full variant of your template._
 
 Finally, you’ll import your data to create the variants.
 
-**3.1** Click on the **List **icon in the top right corner of the Variables panel. In the drop-down menu, select **Load Variable Library**.
+**3.1** Click on the **List** icon in the top right corner of the Variables panel. In the drop-down menu, select **Load Variable Library**.
 
-<img src="https://user-images.githubusercontent.com/112889778/188757086-779c38ea-71db-4014-a6cd-31b5e2748906.png" width="40%"/>
+<img src="https://user-images.githubusercontent.com/112889778/188757086-779c38ea-71db-4014-a6cd-31b5e2748906.png" width="40%"/>  <br/>
+
 
 
 
@@ -105,7 +111,8 @@ Finally, you’ll import your data to create the variants.
 
 **3.3** Your variants should all now have been loaded to your file! Preview them by clicking on the **Data Set** arrows. 
 
-<img src="https://user-images.githubusercontent.com/112889778/188757129-c592a934-5f1e-48b1-b22d-1795f07df539.gif" width="40%"/>
+<img src="https://user-images.githubusercontent.com/112889778/188757129-c592a934-5f1e-48b1-b22d-1795f07df539.gif" width="40%"/> <br/>
+
 
 **3.4** You can export your files individually or in bulk (for this see _**Batch export all of your files using the Actions panel**_)
 
